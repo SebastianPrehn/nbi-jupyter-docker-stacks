@@ -13,9 +13,9 @@ environments:
     - r-notebook-latest
     - r-notebook-4.6.4
     - slurm-notebook-latest
-    - slurm-notebook-24.11.6
-    - slurm-notebook-25.05.6
-    - slurm-notebook-25.11.5
+    - slurm-notebook-25.05.9
+    - slurm-notebook-25.11.8
+    - slurm-notebook-26.05.5
     - slurm-notebook-4.6.4
     - python-cuda-notebook-latest
     - python-cuda-notebook-4.6.4
@@ -28,19 +28,19 @@ environments:
     - qsharp-notebook-latest
     - qsharp-notebook-4.6.4
     - hpc-notebook-latest
-    - hpc-notebook-24.11.6
-    - hpc-notebook-25.05.6
-    - hpc-notebook-25.11.5
+    - hpc-notebook-25.05.9
+    - hpc-notebook-25.11.8
+    - hpc-notebook-26.05.5
     - hpc-notebook-4.6.4
     - hpc-ocean-notebook-latest
-    - hpc-ocean-notebook-24.11.6
-    - hpc-ocean-notebook-25.05.6
-    - hpc-ocean-notebook-25.11.5
+    - hpc-ocean-notebook-25.05.9
+    - hpc-ocean-notebook-25.11.8
+    - hpc-ocean-notebook-26.05.5
     - hpc-ocean-notebook-4.6.4
     - hpc-gpu-notebook-latest
-    - hpc-gpu-notebook-24.11.6
-    - hpc-gpu-notebook-25.05.6
-    - hpc-gpu-notebook-25.11.5
+    - hpc-gpu-notebook-25.05.9
+    - hpc-gpu-notebook-25.11.8
+    - hpc-gpu-notebook-26.05.5
     - hpc-gpu-notebook-4.6.4
     - ocean-notebook-latest
     - ocean-notebook-4.6.4
@@ -680,7 +680,7 @@ pipelines:
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  hpc-gpu-notebook-24.11.6:
+  hpc-gpu-notebook-25.05.9:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -697,21 +697,21 @@ pipelines:
         destination: nbi-jupyter-docker-stacks
         git: https://github.com/ucphhpc/nbi-jupyter-docker-stacks.git
       upstream_hpc-gpu-notebook:
-        pipeline: hpc-notebook-24.11.6
+        pipeline: hpc-notebook-25.05.9
         stage: push
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 24.11.6
+      DEFAULT_TAG: 25.05.9
       EXTRA_TAG: ''
       NOTEBOOK: hpc-gpu-notebook
-      NOTEBOOK_PIPELINE: hpc-gpu-notebook-24.11.6
+      NOTEBOOK_PIPELINE: hpc-gpu-notebook-25.05.9
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  hpc-gpu-notebook-25.05.6:
+  hpc-gpu-notebook-25.11.8:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -728,21 +728,21 @@ pipelines:
         destination: nbi-jupyter-docker-stacks
         git: https://github.com/ucphhpc/nbi-jupyter-docker-stacks.git
       upstream_hpc-gpu-notebook:
-        pipeline: hpc-notebook-25.05.6
+        pipeline: hpc-notebook-25.11.8
         stage: push
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 25.05.6
+      DEFAULT_TAG: 25.11.8
       EXTRA_TAG: ''
       NOTEBOOK: hpc-gpu-notebook
-      NOTEBOOK_PIPELINE: hpc-gpu-notebook-25.05.6
+      NOTEBOOK_PIPELINE: hpc-gpu-notebook-25.11.8
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  hpc-gpu-notebook-25.11.5:
+  hpc-gpu-notebook-26.05.5:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -759,15 +759,15 @@ pipelines:
         destination: nbi-jupyter-docker-stacks
         git: https://github.com/ucphhpc/nbi-jupyter-docker-stacks.git
       upstream_hpc-gpu-notebook:
-        pipeline: hpc-notebook-25.11.5
+        pipeline: hpc-notebook-26.05.5
         stage: push
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 25.11.5
+      DEFAULT_TAG: 26.05.5
       EXTRA_TAG: ''
       NOTEBOOK: hpc-gpu-notebook
-      NOTEBOOK_PIPELINE: hpc-gpu-notebook-25.11.5
+      NOTEBOOK_PIPELINE: hpc-gpu-notebook-26.05.5
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
@@ -835,7 +835,7 @@ pipelines:
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  hpc-notebook-24.11.6:
+  hpc-notebook-25.05.9:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -852,21 +852,21 @@ pipelines:
         destination: nbi-jupyter-docker-stacks
         git: https://github.com/ucphhpc/nbi-jupyter-docker-stacks.git
       upstream_hpc-notebook:
-        pipeline: slurm-notebook-24.11.6
+        pipeline: slurm-notebook-25.05.9
         stage: push
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 24.11.6
+      DEFAULT_TAG: 25.05.9
       EXTRA_TAG: ''
       NOTEBOOK: hpc-notebook
-      NOTEBOOK_PIPELINE: hpc-notebook-24.11.6
+      NOTEBOOK_PIPELINE: hpc-notebook-25.05.9
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  hpc-notebook-25.05.6:
+  hpc-notebook-25.11.8:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -883,21 +883,21 @@ pipelines:
         destination: nbi-jupyter-docker-stacks
         git: https://github.com/ucphhpc/nbi-jupyter-docker-stacks.git
       upstream_hpc-notebook:
-        pipeline: slurm-notebook-25.05.6
+        pipeline: slurm-notebook-25.11.8
         stage: push
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 25.05.6
+      DEFAULT_TAG: 25.11.8
       EXTRA_TAG: ''
       NOTEBOOK: hpc-notebook
-      NOTEBOOK_PIPELINE: hpc-notebook-25.05.6
+      NOTEBOOK_PIPELINE: hpc-notebook-25.11.8
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  hpc-notebook-25.11.5:
+  hpc-notebook-26.05.5:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -914,15 +914,15 @@ pipelines:
         destination: nbi-jupyter-docker-stacks
         git: https://github.com/ucphhpc/nbi-jupyter-docker-stacks.git
       upstream_hpc-notebook:
-        pipeline: slurm-notebook-25.11.5
+        pipeline: slurm-notebook-26.05.5
         stage: push
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 25.11.5
+      DEFAULT_TAG: 26.05.5
       EXTRA_TAG: ''
       NOTEBOOK: hpc-notebook
-      NOTEBOOK_PIPELINE: hpc-notebook-25.11.5
+      NOTEBOOK_PIPELINE: hpc-notebook-26.05.5
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
@@ -990,7 +990,7 @@ pipelines:
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  hpc-ocean-notebook-24.11.6:
+  hpc-ocean-notebook-25.05.9:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -1007,21 +1007,21 @@ pipelines:
         destination: nbi-jupyter-docker-stacks
         git: https://github.com/ucphhpc/nbi-jupyter-docker-stacks.git
       upstream_hpc-ocean-notebook:
-        pipeline: slurm-notebook-24.11.6
+        pipeline: slurm-notebook-25.05.9
         stage: push
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 24.11.6
+      DEFAULT_TAG: 25.05.9
       EXTRA_TAG: ''
       NOTEBOOK: hpc-ocean-notebook
-      NOTEBOOK_PIPELINE: hpc-ocean-notebook-24.11.6
+      NOTEBOOK_PIPELINE: hpc-ocean-notebook-25.05.9
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  hpc-ocean-notebook-25.05.6:
+  hpc-ocean-notebook-25.11.8:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -1038,21 +1038,21 @@ pipelines:
         destination: nbi-jupyter-docker-stacks
         git: https://github.com/ucphhpc/nbi-jupyter-docker-stacks.git
       upstream_hpc-ocean-notebook:
-        pipeline: slurm-notebook-25.05.6
+        pipeline: slurm-notebook-25.11.8
         stage: push
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 25.05.6
+      DEFAULT_TAG: 25.11.8
       EXTRA_TAG: ''
       NOTEBOOK: hpc-ocean-notebook
-      NOTEBOOK_PIPELINE: hpc-ocean-notebook-25.05.6
+      NOTEBOOK_PIPELINE: hpc-ocean-notebook-25.11.8
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  hpc-ocean-notebook-25.11.5:
+  hpc-ocean-notebook-26.05.5:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -1069,15 +1069,15 @@ pipelines:
         destination: nbi-jupyter-docker-stacks
         git: https://github.com/ucphhpc/nbi-jupyter-docker-stacks.git
       upstream_hpc-ocean-notebook:
-        pipeline: slurm-notebook-25.11.5
+        pipeline: slurm-notebook-26.05.5
         stage: push
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 25.11.5
+      DEFAULT_TAG: 26.05.5
       EXTRA_TAG: ''
       NOTEBOOK: hpc-ocean-notebook
-      NOTEBOOK_PIPELINE: hpc-ocean-notebook-25.11.5
+      NOTEBOOK_PIPELINE: hpc-ocean-notebook-26.05.5
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
@@ -1579,7 +1579,7 @@ pipelines:
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  slurm-notebook-24.11.6:
+  slurm-notebook-25.05.9:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -1601,16 +1601,16 @@ pipelines:
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 24.11.6
+      DEFAULT_TAG: 25.05.9
       EXTRA_TAG: ''
       NOTEBOOK: slurm-notebook
-      NOTEBOOK_PIPELINE: slurm-notebook-24.11.6
+      NOTEBOOK_PIPELINE: slurm-notebook-25.05.9
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  slurm-notebook-25.05.6:
+  slurm-notebook-25.11.8:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -1632,16 +1632,16 @@ pipelines:
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 25.05.6
+      DEFAULT_TAG: 25.11.8
       EXTRA_TAG: ''
       NOTEBOOK: slurm-notebook
-      NOTEBOOK_PIPELINE: slurm-notebook-25.05.6
+      NOTEBOOK_PIPELINE: slurm-notebook-25.11.8
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
     template: notebook_image
     timer: *id001
-  slurm-notebook-25.11.5:
+  slurm-notebook-26.05.5:
     display_order: -1
     group: notebook_image
     label_template: ${COUNT}
@@ -1663,10 +1663,10 @@ pipelines:
     parameters:
       ARGS: ''
       COMMIT_TAG: GO_REVISION_UCPHHPC_IMAGES
-      DEFAULT_TAG: 25.11.5
+      DEFAULT_TAG: 26.05.5
       EXTRA_TAG: ''
       NOTEBOOK: slurm-notebook
-      NOTEBOOK_PIPELINE: slurm-notebook-25.11.5
+      NOTEBOOK_PIPELINE: slurm-notebook-26.05.5
       PUSH_DIRECTORY: publish-docker-scripts
       SRC_DIRECTORY: nbi-jupyter-docker-stacks
       TEST_DIRECTORY: nbi-jupyter-docker-stacks
